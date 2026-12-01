@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Not ve GNO Takip</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="ust-bar">
+            <h1>Öğrenci Not ve GNO Takip</h1>
+            <button id="tema-btn" class="tema-btn" type="button">🌙 Karanlık Mod</button>
+        </header>
+
+        <div class="ozet-kartlar">
+            <div class="kart">
+                <span>Toplam Ders</span>
+                <strong id="toplam-ders">0</strong>
+            </div>
+            <div class="kart">
+                <span>Toplam Kredi</span>
+                <strong id="toplam-kredi">0</strong>
+            </div>
+            <div class="kart vurgu">
+                <span>GNO (4.00)</span>
+                <strong id="gno-degeri">0.00</strong>
+            </div>
+        </div>
+
+        <form id="ders-formu" class="form-kutu">
+            <input type="text" id="ders-ad" placeholder="Ders Adı (ör. Programlama)" required>
+            <input type="number" id="ders-kredi" placeholder="Kredi" min="1" max="30" required>
+            <input type="number" id="ders-vize" placeholder="Vize (0-100)" min="0" max="100" step="0.1" required>
+            <input type="number" id="ders-final" placeholder="Final (0-100)" min="0" max="100" step="0.1" required>
+            <button type="submit">Ders Ekle</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Ders</th>
+                    <th>Kredi</th>
+                    <th>Vize</th>
+                    <th>Final</th>
+                    <th>Ortalama</th>
+                    <th>Harf</th>
+                    <th>İşlem</th>
+                </tr>
+            </thead>
+            <tbody id="ders-listesi"></tbody>
+        </table>
+        <p id="bos-mesaj" class="bos-mesaj">Henüz kayıtlı ders yok.</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
