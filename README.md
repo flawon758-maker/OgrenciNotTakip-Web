@@ -2,7 +2,7 @@
 
 HTML, CSS ve JavaScript ile geliştirilmiş, tarayıcı hafızasında (`localStorage`) veri saklayan canlı not ve GNO hesaplama uygulaması.
 
-🔗 **Canlı Demo:** https://flawon758-maker.github.io/Not-takip/
+🔗 **Canlı Demo:** https://flawon758-maker.github.io/OgrenciNotTakip-Web/
 
 ## Özellikler
 - Ders, kredi, vize ve final bilgisi ile ortalama ve harf notu hesaplama
